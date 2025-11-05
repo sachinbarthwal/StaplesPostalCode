@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StaplesPostalCode", "StaplesPostalCode\StaplesPostalCode.csproj", "{D304E560-D1AD-4E02-B9E7-C616AD2AE6A6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D304E560-D1AD-4E02-B9E7-C616AD2AE6A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D304E560-D1AD-4E02-B9E7-C616AD2AE6A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D304E560-D1AD-4E02-B9E7-C616AD2AE6A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D304E560-D1AD-4E02-B9E7-C616AD2AE6A6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7C7301E2-7D33-43FF-951C-B1C316485F44}
+	EndGlobalSection
+EndGlobal

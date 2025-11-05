@@ -1,0 +1,33 @@
+@StaplesPostalCode_HostAddress = http://localhost:5101
+
+### Login to get JWT token
+POST {{StaplesPostalCode_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "demo",
+  "password": "demo"
+}
+
+### Get stores (requires token from login above)
+# Copy the token from login response and replace YOUR_TOKEN_HERE
+GET {{StaplesPostalCode_HostAddress}}/api/stores?postalCode=M5G2C2
+Authorization: Bearer YOUR_TOKEN_HERE
+
+### Get stores - Toronto
+GET {{StaplesPostalCode_HostAddress}}/api/stores?postalCode=M5G2C2
+Authorization: Bearer YOUR_TOKEN_HERE
+
+### Get stores - Pickering
+GET {{StaplesPostalCode_HostAddress}}/api/stores?postalCode=L1V7B1
+Authorization: Bearer YOUR_TOKEN_HERE
+
+### Get stores - Ottawa
+GET {{StaplesPostalCode_HostAddress}}/api/stores?postalCode=K1A0B1
+Authorization: Bearer YOUR_TOKEN_HERE
+
+### Test invalid postal code (should return 400)
+GET {{StaplesPostalCode_HostAddress}}/api/stores?postalCode=INVALID
+Authorization: Bearer YOUR_TOKEN_HERE
+
+# Response
